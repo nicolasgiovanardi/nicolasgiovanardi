@@ -1,3 +1,3 @@
 ### Hi, I'm Nicolas 👋
 
-M1 student in Artificial Intelligence at Université Paris-Saclay, with a background in mechanical engineering (UFSC, TU Munich). I've built ML forecasting models and LLM-based agentic workflows at BMW, and researched seismic data compression, with publications at ML4PS and Forum Acusticum.
+What I enjoy most is the deep link between compression and intelligence, the idea that a model which truly understands its data is also the one that can describe it in the fewest bits. I love that training a language model is, in a sense, building the best possible compressor, and most of my projects sit somewhere between information theory and deep learning.
